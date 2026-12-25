@@ -1,8 +1,9 @@
-const CACHE_NAME = "guitar-tuner-v1";
+const CACHE_NAME = "guitar-tuner-v2";
 const ASSETS = [
   "./",
   "./index.html",
   "./manifest.webmanifest"
+  "./icon.png"
 ];
 
 // Save the files to the phone's cache when installed
